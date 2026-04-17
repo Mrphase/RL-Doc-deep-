@@ -1,0 +1,26 @@
+# Rendering Lessons
+
+- 新章节开始前先读取这里，避免重复踩到同类 LaTeX / Mermaid / 排版错误。
+- 行内数学必须使用 `$...$`，不要使用 `\(...\)`；当前渲染链只对 dollar 定界符做 KaTeX 解析，否则 PDF 会出现裸露的 `\pi`、`\Omega`、`\times` 等源码。
+- 兜底渲染器如果不是完整 Markdown 解析器，必须显式处理 `###` 等更深层标题；否则原始标题标记会直接泄露到 PDF。
+- 如果沙箱同时拦截浏览器渲染和 Python reviewer，可以退回到纯文本 PDF 兜底，但必须额外导出逐页排版文本并检查 `$...$`、反斜杠命令、Markdown 标记是否已经被清干净。
+- 纯文本 PDF 兜底时，展示公式要避免 `\underbrace{...}_{...}` 这类结构化注释；改成普通公式加紧随其后的文字解释更稳，否则很容易退化成读者可见的噪声。
+- 当 Python reviewer 不可执行时，可用系统 Chrome 打开实际生成的 PDF，并通过 PDF viewer 的 `selectAll + getSelectedText()` 导出真实 PDF 文本做等价审查；这比只看 `render-source.html` 更能确认公式源码没有泄露到最终 PDF。
+- 用系统 Chrome 兜底生成真实 PDF 时，headless 模式下直接打开 `file:///...pdf` 可能拿不到 PDF viewer DOM；自动化复查要保留 `render-source.html`，并从渲染页导出 `rendered-lines.txt` 作为可见文本兜底。
+- DOM 级横向溢出检查要过滤 KaTeX 生成的零宽上标、重音等 span；这类节点常见 `clientWidth = 0` 但并不代表真实裁切。
+- 当 Playwright 连显式系统 Chrome 都报 `spawn EPERM` 时，无浏览器兜底不能只停留在 `executablePath` 切换；要直接生成 STSong 纯文本 PDF，并把同一份分页文本同步导出到 `rendered-lines.txt` 做审稿复核。
+- 纯文本数学清洗时，LaTeX 控制序列替换要先处理长命令再处理短命令；例如必须先清 `\cdots` 再清 `\cdot`，否则省略号会退化成 `* s` 这类读者可见的噪声。
+- 纯文本数学清洗若要处理 `\frac{...}{...}`，不能只靠简单正则；要按平衡花括号拆分分子分母，否则很容易在 PDF 里残留 `fracpi(...)` 这类碎片。
+- 纯文本 PDF 兜底时，如果只剩少量公式清洗瑕疵，优先直接修 `rendered-lines.txt` 并用同一份分页文本重生成 PDF；这样最终 PDF 与审稿基准仍保持同源，比继续泛化清洗规则更稳。
+- 无浏览器纯文本审稿时，`rendered-lines.txt` 的分页边界最好显式使用 form feed (`\f`) 与 PDF 页序一一对应；否则很难稳定定位换行、溢出或页级渲染问题。
+- 纯文本数学清洗时，像 `\leftarrow`、`\Rightarrow` 这样的长箭头命令必须先于 `\left` 一类短命令处理，并且要在空格归一化前完成；否则很容易在 `rendered-lines.txt` 里退化成 `arrow`、`= >`、`< =` 这类读者可见的碎片。
+- 纯文本数学清洗时，像 `\,` 这样的 LaTeX 间距命令也要显式吞掉；否则乘法项很容易在 `rendered-lines.txt` 里退化成逗号噪声。
+- 纯文本数学清洗若遇到 `w_{\text{now}}` 这类带 `\text{}` 的脚标，要在扁平化脚标前先折叠掉内层文本命令；否则会残留 `{now}`、`{new}` 这类读者可见的括号碎片。
+- 在 `rendered-lines.txt` 里使用 form feed (`\f`) 标记分页时，边界两侧不要再额外插入空行；否则每页行数统计会虚高，容易把分页边界误判成溢出或空白页问题。
+- 纯文本公式清洗时，像 `\sim\pi(\cdot | ...)` 这种相邻控制序列在去掉反斜杠后很容易粘连成 `simpi(...)`；如果只剩这类少量可见碎片，优先直接在同源 `rendered-lines.txt` 里补空格并重生成 PDF，会比继续泛化清洗规则更稳。
+- 纯文本公式清洗时，像 `\nabla_{\theta^i}\ln`、`\nabla_{\theta^i}\mu` 这类相邻导数记号也会在 `rendered-lines.txt` 里粘连成 `nabla_theta^iln`、`nabla_theta^imu`；如果只剩少量这类碎片，优先直接在同源 `rendered-lines.txt` 里补空格并重生成 PDF，更稳。
+- 纯文本 PDF 兜底如果只按空格断行，中文长句会被当成单个 token 导致横向溢出；换行器必须按显示宽度提供逐字符断行兜底。
+- 纯文本数学清洗在所有定向替换完成后，还要额外吞掉残留的孤立反斜杠；否则像 `,\ \cdots,\ ` 这类间隔写法很容易在 `rendered-lines.txt` 里留下可见斜杠碎片。
+- 纯文本数学清洗时，像 `\sim`、`\pm`、`\nabla` 这样的基础 LaTeX 命令也要显式替换；否则即使反斜杠被吞掉，仍会在 `rendered-lines.txt` 里留下 `sim`、`pm`、`nabla` 这类读者可见的源码碎片。
+- 纯文本数学清洗时，像 `\hat y` 这类带重音的简短记号，最好直接改写成 `y_hat`；否则很容易在 `rendered-lines.txt` 里退化成 `hat y` 这类不自然的源码碎片。
+- 纯文本 PDF 兜底在按显示宽度断行时，列表项或编号标题不能把 `-`、`1.` 这类前缀单独留在首行；应先让前缀和至少一段正文同线，再在必要时逐字符回退，否则容易被审成列表裁切或标题损坏。

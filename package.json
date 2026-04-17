@@ -1,0 +1,23 @@
+{
+  "name": "rl-doc-deep",
+  "version": "1.0.0",
+  "description": "Repo-local Ralphy environment for summarizing Deep Reinforcement Learning into markdown and reviewed PDFs.",
+  "main": "index.js",
+  "scripts": {
+    "test:py": ".\\.venv\\Scripts\\python -m pytest tests\\test_book_pipeline.py tests\\test_build_prd.py tests\\test_chapter_vision_digest.py tests\\test_review_pdf.py",
+    "test:node": "node --test tests\\render_pdf.test.mjs",
+    "test": "npm run test:py && npm run test:node",
+    "render:smoke": "node .\\scripts\\render_pdf.mjs --input .\\samples\\render_smoke.md --output .\\samples\\render_smoke.pdf"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "katex": "^0.16.45",
+    "markdown-it": "^14.1.1",
+    "markdown-it-texmath": "^1.0.0",
+    "mermaid": "^11.14.0",
+    "playwright": "^1.59.1"
+  }
+}

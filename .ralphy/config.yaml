@@ -1,0 +1,47 @@
+# Ralphy Configuration
+# https://github.com/michaelshimeles/ralphy
+
+# Project info (auto-detected, edit if needed)
+project:
+  name: "RL-Doc-deep"
+  language: "Python + JavaScript"
+  framework: "Repo-local automation scripts"
+  description: "Use ralphy to summarize 《深度强化学习》 into beginner-friendly markdown notes and reviewed PDFs."
+
+# Commands (auto-detected from package.json/pyproject.toml)
+commands:
+  test: ".\\.venv\\Scripts\\python -m pytest tests\\test_book_pipeline.py tests\\test_build_prd.py tests\\test_chapter_vision_digest.py tests\\test_review_pdf.py && node --test tests\\render_pdf.test.mjs"
+  lint: ""
+  build: "node .\\scripts\\render_pdf.mjs --input .\\samples\\render_smoke.md --output .\\samples\\render_smoke.pdf"
+
+# Rules - instructions the AI MUST follow
+# These are injected into every prompt
+rules:
+  - "Only operate inside E:/Ecode/RL-Doc-deep."
+  - "Treat inputs/** and book/chapters/** as read-only source material."
+  - "Before writing a chapter, read learns/rendering_lessons.md and reuse the recorded rendering fixes."
+  - "If book/vision/<slug>.md is missing, generate a visual digest from the chapter page images before summarizing."
+  - "When OCR text conflicts with formulas, figures, or symbols in the page image, trust the image and the visual digest."
+  - "Every chapter task must generate learn/<slug>.md and pdf/<slug>.pdf."
+  - "Every chapter task must run the render -> reviewer -> revise loop until reviewer returns pass or the task hits 3 rounds."
+  - "Explain mathematics for beginners, but do not skip hard points."
+  - "Use valid KaTeX syntax for formulas and valid Mermaid syntax for flowcharts."
+  - "Do not rewrite repo tooling or configuration files while working on chapter tasks."
+
+# Boundaries - files/folders the AI should not modify
+boundaries:
+  never_touch:
+    - ".ralphy/config.yaml"
+    - ".ralphy/AGENTS.md"
+    - "PRD.yaml"
+    - "inputs/**"
+    - "book/chapters.yaml"
+    - "book/chapters/**"
+    - "book/toc_seed.yaml"
+    - "scripts/**"
+    - "schemas/**"
+    - "samples/**"
+    - "package.json"
+    - "package-lock.json"
+    - ".venv/**"
+    - "node_modules/**"

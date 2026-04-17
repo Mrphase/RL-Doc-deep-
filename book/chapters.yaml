@@ -1,0 +1,181 @@
+chapters:
+- number: '1'
+  title: 机器学习基础
+  part: 第一部分 基础知识
+  start_page: 11
+  end_page: 26
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/01_machine-learning-basics.md
+  page_images_dir: book/page-images/01_machine-learning-basics
+  vision_file: book/vision/01_machine-learning-basics.md
+- number: '2'
+  title: 蒙特卡洛
+  part: 第一部分 基础知识
+  start_page: 27
+  end_page: 38
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/02_monte-carlo.md
+  page_images_dir: book/page-images/02_monte-carlo
+  vision_file: book/vision/02_monte-carlo.md
+- number: '3'
+  title: 强化学习基本概念
+  part: 第一部分 基础知识
+  start_page: 39
+  end_page: 58
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/03_rl-core-concepts.md
+  page_images_dir: book/page-images/03_rl-core-concepts
+  vision_file: book/vision/03_rl-core-concepts.md
+- number: '4'
+  title: DQN 与 Q 学习
+  part: 第二部分 价值学习
+  start_page: 59
+  end_page: 74
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/04_dqn-and-q-learning.md
+  page_images_dir: book/page-images/04_dqn-and-q-learning
+  vision_file: book/vision/04_dqn-and-q-learning.md
+- number: '5'
+  title: SARSA 算法
+  part: 第二部分 价值学习
+  start_page: 75
+  end_page: 88
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/05_sarsa.md
+  page_images_dir: book/page-images/05_sarsa
+  vision_file: book/vision/05_sarsa.md
+- number: '6'
+  title: 价值学习高级技巧
+  part: 第二部分 价值学习
+  start_page: 89
+  end_page: 112
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/06_advanced-value-learning.md
+  page_images_dir: book/page-images/06_advanced-value-learning
+  vision_file: book/vision/06_advanced-value-learning.md
+- number: '7'
+  title: 策略梯度方法
+  part: 第三部分 策略学习
+  start_page: 113
+  end_page: 132
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/07_policy-gradient-methods.md
+  page_images_dir: book/page-images/07_policy-gradient-methods
+  vision_file: book/vision/07_policy-gradient-methods.md
+- number: '8'
+  title: 带基线的策略梯度方法
+  part: 第三部分 策略学习
+  start_page: 133
+  end_page: 146
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/08_baseline-policy-gradient-methods.md
+  page_images_dir: book/page-images/08_baseline-policy-gradient-methods
+  vision_file: book/vision/08_baseline-policy-gradient-methods.md
+- number: '9'
+  title: 策略学习高级技巧
+  part: 第三部分 策略学习
+  start_page: 147
+  end_page: 156
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/09_advanced-policy-learning.md
+  page_images_dir: book/page-images/09_advanced-policy-learning
+  vision_file: book/vision/09_advanced-policy-learning.md
+- number: '10'
+  title: 连续控制
+  part: 第三部分 策略学习
+  start_page: 157
+  end_page: 176
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/10_continuous-control.md
+  page_images_dir: book/page-images/10_continuous-control
+  vision_file: book/vision/10_continuous-control.md
+- number: '11'
+  title: 对状态的不完全观测
+  part: 第三部分 策略学习
+  start_page: 177
+  end_page: 184
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/11_partial-observability.md
+  page_images_dir: book/page-images/11_partial-observability
+  vision_file: book/vision/11_partial-observability.md
+- number: '12'
+  title: 模仿学习
+  part: 第三部分 策略学习
+  start_page: 185
+  end_page: 202
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/12_imitation-learning.md
+  page_images_dir: book/page-images/12_imitation-learning
+  vision_file: book/vision/12_imitation-learning.md
+- number: '13'
+  title: 并行计算
+  part: 第四部分 多智能体强化学习
+  start_page: 203
+  end_page: 218
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/13_parallel-computing.md
+  page_images_dir: book/page-images/13_parallel-computing
+  vision_file: book/vision/13_parallel-computing.md
+- number: '14'
+  title: 多智能体系统
+  part: 第四部分 多智能体强化学习
+  start_page: 219
+  end_page: 230
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/14_multi-agent-systems.md
+  page_images_dir: book/page-images/14_multi-agent-systems
+  vision_file: book/vision/14_multi-agent-systems.md
+- number: '15'
+  title: 合作关系设定下的多智能体强化学习
+  part: 第四部分 多智能体强化学习
+  start_page: 231
+  end_page: 246
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/15_cooperative-multi-agent-rl.md
+  page_images_dir: book/page-images/15_cooperative-multi-agent-rl
+  vision_file: book/vision/15_cooperative-multi-agent-rl.md
+- number: '16'
+  title: 非合作关系设定下的多智能体强化学习
+  part: 第四部分 多智能体强化学习
+  start_page: 247
+  end_page: 264
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/16_competitive-multi-agent-rl.md
+  page_images_dir: book/page-images/16_competitive-multi-agent-rl
+  vision_file: book/vision/16_competitive-multi-agent-rl.md
+- number: '17'
+  title: 注意力机制与多智能体强化学习
+  part: 第四部分 多智能体强化学习
+  start_page: 265
+  end_page: 276
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/17_attention-and-marl.md
+  page_images_dir: book/page-images/17_attention-and-marl
+  vision_file: book/vision/17_attention-and-marl.md
+- number: '18'
+  title: AlphaGo 与蒙特卡洛树搜索
+  part: 第五部分 应用与展望
+  start_page: 277
+  end_page: 290
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/18_alphago-and-mcts.md
+  page_images_dir: book/page-images/18_alphago-and-mcts
+  vision_file: book/vision/18_alphago-and-mcts.md
+- number: '19'
+  title: 现实世界中的应用
+  part: 第五部分 应用与展望
+  start_page: 291
+  end_page: 310
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/19_real-world-applications.md
+  page_images_dir: book/page-images/19_real-world-applications
+  vision_file: book/vision/19_real-world-applications.md
+- number: A
+  title: 贝尔曼方程
+  part: 第五部分 应用与展望
+  start_page: 311
+  end_page: 321
+  source_pdf: inputs/深度强化学习 Deep Reinforcement Learning (王树森 黎彧君 张志华).pdf
+  source_file: book/chapters/A_bellman-equation.md
+  page_images_dir: book/page-images/A_bellman-equation
+  vision_file: book/vision/A_bellman-equation.md

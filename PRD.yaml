@@ -1,0 +1,432 @@
+tasks:
+  - title: 整理第1章：机器学习基础
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/01_machine-learning-basics.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/01_machine-learning-basics.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/01_machine-learning-basics.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/01_machine-learning-basics`
+      和 `book/vision/01_machine-learning-basics.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/01_machine-learning-basics.md`，再渲染成
+      `./pdf/01_machine-learning-basics.pdf`。
+
+      审稿反馈目录为 `./reviews/01_machine-learning-basics`，必须执行 reviewer 审稿并根据反馈修正，最多
+      3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第2章：蒙特卡洛
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/02_monte-carlo.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/02_monte-carlo.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/02_monte-carlo.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/02_monte-carlo` 和
+      `book/vision/02_monte-carlo.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/02_monte-carlo.md`，再渲染成
+      `./pdf/02_monte-carlo.pdf`。
+
+      审稿反馈目录为 `./reviews/02_monte-carlo`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第3章：强化学习基本概念
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/03_rl-core-concepts.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/03_rl-core-concepts.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/03_rl-core-concepts.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/03_rl-core-concepts` 和
+      `book/vision/03_rl-core-concepts.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/03_rl-core-concepts.md`，再渲染成
+      `./pdf/03_rl-core-concepts.pdf`。
+
+      审稿反馈目录为 `./reviews/03_rl-core-concepts`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第4章：DQN 与 Q 学习
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/04_dqn-and-q-learning.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/04_dqn-and-q-learning.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/04_dqn-and-q-learning.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/04_dqn-and-q-learning` 和
+      `book/vision/04_dqn-and-q-learning.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/04_dqn-and-q-learning.md`，再渲染成
+      `./pdf/04_dqn-and-q-learning.pdf`。
+
+      审稿反馈目录为 `./reviews/04_dqn-and-q-learning`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第5章：SARSA 算法
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/05_sarsa.md`，并先阅读 `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/05_sarsa.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/05_sarsa.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/05_sarsa` 和
+      `book/vision/05_sarsa.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/05_sarsa.md`，再渲染成 `./pdf/05_sarsa.pdf`。
+
+      审稿反馈目录为 `./reviews/05_sarsa`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第6章：价值学习高级技巧
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/06_advanced-value-learning.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/06_advanced-value-learning.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/06_advanced-value-learning.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/06_advanced-value-learning`
+      和 `book/vision/06_advanced-value-learning.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/06_advanced-value-learning.md`，再渲染成
+      `./pdf/06_advanced-value-learning.pdf`。
+
+      审稿反馈目录为 `./reviews/06_advanced-value-learning`，必须执行 reviewer 审稿并根据反馈修正，最多
+      3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第7章：策略梯度方法
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/07_policy-gradient-methods.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/07_policy-gradient-methods.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/07_policy-gradient-methods.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/07_policy-gradient-methods`
+      和 `book/vision/07_policy-gradient-methods.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/07_policy-gradient-methods.md`，再渲染成
+      `./pdf/07_policy-gradient-methods.pdf`。
+
+      审稿反馈目录为 `./reviews/07_policy-gradient-methods`，必须执行 reviewer 审稿并根据反馈修正，最多
+      3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第8章：带基线的策略梯度方法
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/08_baseline-policy-gradient-methods.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/08_baseline-policy-gradient-methods.md`
+      是否存在；如果不存在，先运行 `python .\scripts\chapter_vision_digest.py --chapters
+      .\book\chapters.yaml --source-file
+      book/chapters/08_baseline-policy-gradient-methods.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录
+      `book/page-images/08_baseline-policy-gradient-methods` 和
+      `book/vision/08_baseline-policy-gradient-methods.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/08_baseline-policy-gradient-methods.md`，再渲染成
+      `./pdf/08_baseline-policy-gradient-methods.pdf`。
+
+      审稿反馈目录为 `./reviews/08_baseline-policy-gradient-methods`，必须执行 reviewer
+      审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第9章：策略学习高级技巧
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/09_advanced-policy-learning.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/09_advanced-policy-learning.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/09_advanced-policy-learning.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/09_advanced-policy-learning`
+      和 `book/vision/09_advanced-policy-learning.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/09_advanced-policy-learning.md`，再渲染成
+      `./pdf/09_advanced-policy-learning.pdf`。
+
+      审稿反馈目录为 `./reviews/09_advanced-policy-learning`，必须执行 reviewer 审稿并根据反馈修正，最多
+      3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第10章：连续控制
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/10_continuous-control.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/10_continuous-control.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/10_continuous-control.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/10_continuous-control` 和
+      `book/vision/10_continuous-control.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/10_continuous-control.md`，再渲染成
+      `./pdf/10_continuous-control.pdf`。
+
+      审稿反馈目录为 `./reviews/10_continuous-control`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第11章：对状态的不完全观测
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/11_partial-observability.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/11_partial-observability.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/11_partial-observability.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/11_partial-observability` 和
+      `book/vision/11_partial-observability.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/11_partial-observability.md`，再渲染成
+      `./pdf/11_partial-observability.pdf`。
+
+      审稿反馈目录为 `./reviews/11_partial-observability`，必须执行 reviewer 审稿并根据反馈修正，最多 3
+      轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第12章：模仿学习
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/12_imitation-learning.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/12_imitation-learning.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/12_imitation-learning.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/12_imitation-learning` 和
+      `book/vision/12_imitation-learning.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/12_imitation-learning.md`，再渲染成
+      `./pdf/12_imitation-learning.pdf`。
+
+      审稿反馈目录为 `./reviews/12_imitation-learning`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第13章：并行计算
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/13_parallel-computing.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/13_parallel-computing.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/13_parallel-computing.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/13_parallel-computing` 和
+      `book/vision/13_parallel-computing.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/13_parallel-computing.md`，再渲染成
+      `./pdf/13_parallel-computing.pdf`。
+
+      审稿反馈目录为 `./reviews/13_parallel-computing`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第14章：多智能体系统
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/14_multi-agent-systems.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/14_multi-agent-systems.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/14_multi-agent-systems.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/14_multi-agent-systems` 和
+      `book/vision/14_multi-agent-systems.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/14_multi-agent-systems.md`，再渲染成
+      `./pdf/14_multi-agent-systems.pdf`。
+
+      审稿反馈目录为 `./reviews/14_multi-agent-systems`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第15章：合作关系设定下的多智能体强化学习
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/15_cooperative-multi-agent-rl.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/15_cooperative-multi-agent-rl.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/15_cooperative-multi-agent-rl.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录
+      `book/page-images/15_cooperative-multi-agent-rl` 和
+      `book/vision/15_cooperative-multi-agent-rl.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/15_cooperative-multi-agent-rl.md`，再渲染成
+      `./pdf/15_cooperative-multi-agent-rl.pdf`。
+
+      审稿反馈目录为 `./reviews/15_cooperative-multi-agent-rl`，必须执行 reviewer
+      审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第16章：非合作关系设定下的多智能体强化学习
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/16_competitive-multi-agent-rl.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/16_competitive-multi-agent-rl.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/16_competitive-multi-agent-rl.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录
+      `book/page-images/16_competitive-multi-agent-rl` 和
+      `book/vision/16_competitive-multi-agent-rl.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/16_competitive-multi-agent-rl.md`，再渲染成
+      `./pdf/16_competitive-multi-agent-rl.pdf`。
+
+      审稿反馈目录为 `./reviews/16_competitive-multi-agent-rl`，必须执行 reviewer
+      审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第17章：注意力机制与多智能体强化学习
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/17_attention-and-marl.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/17_attention-and-marl.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/17_attention-and-marl.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/17_attention-and-marl` 和
+      `book/vision/17_attention-and-marl.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/17_attention-and-marl.md`，再渲染成
+      `./pdf/17_attention-and-marl.pdf`。
+
+      审稿反馈目录为 `./reviews/17_attention-and-marl`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第18章：AlphaGo 与蒙特卡洛树搜索
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/18_alphago-and-mcts.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/18_alphago-and-mcts.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/18_alphago-and-mcts.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/18_alphago-and-mcts` 和
+      `book/vision/18_alphago-and-mcts.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/18_alphago-and-mcts.md`，再渲染成
+      `./pdf/18_alphago-and-mcts.pdf`。
+
+      审稿反馈目录为 `./reviews/18_alphago-and-mcts`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理第19章：现实世界中的应用
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/19_real-world-applications.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/19_real-world-applications.md` 是否存在；如果不存在，先运行
+      `python .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/19_real-world-applications.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/19_real-world-applications`
+      和 `book/vision/19_real-world-applications.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/19_real-world-applications.md`，再渲染成
+      `./pdf/19_real-world-applications.pdf`。
+
+      审稿反馈目录为 `./reviews/19_real-world-applications`，必须执行 reviewer 审稿并根据反馈修正，最多
+      3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
+  - title: 整理附录A：贝尔曼方程
+    completed: true
+    description: >-
+      读取章节源文件 `book/chapters/A_bellman-equation.md`，并先阅读
+      `./learns/rendering_lessons.md`。
+
+      先检查视觉补强文件 `book/vision/A_bellman-equation.md` 是否存在；如果不存在，先运行 `python
+      .\scripts\chapter_vision_digest.py --chapters .\book\chapters.yaml
+      --source-file book/chapters/A_bellman-equation.md` 生成它。
+
+      写总结前，遇到公式、图表、符号损坏时，优先参考页图目录 `book/page-images/A_bellman-equation` 和
+      `book/vision/A_bellman-equation.md`。
+
+      输出简洁易懂、但不回避难点的中文总结到 `./learn/A_bellman-equation.md`，再渲染成
+      `./pdf/A_bellman-equation.pdf`。
+
+      审稿反馈目录为 `./reviews/A_bellman-equation`，必须执行 reviewer 审稿并根据反馈修正，最多 3 轮。
+
+      只有当 reviewer 最终返回 pass 时，本章才算完成。
+
+      把本章新增的通用渲染经验追加到 `./learns/rendering_lessons.md`。
